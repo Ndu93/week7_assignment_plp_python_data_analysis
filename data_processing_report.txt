@@ -1,0 +1,41 @@
+============================================================
+BANK MARKETING DATA PROCESSING SUMMARY REPORT
+============================================================
+Generated on: 2025-09-21 22:47:54
+File: bank-full.csv
+Final dataset shape: (45211, 17)
+
+DATA QUALITY METRICS:
+----------------------------------------
+Total rows: 45,211
+Total columns: 17
+Missing values: 0
+Duplicate rows removed: 0
+
+COLUMN INFORMATION:
+----------------------------------------
+age: int64 | Unique: 77 | Missing: 0
+job: object | Unique: 12 | Missing: 0
+marital: object | Unique: 3 | Missing: 0
+education: object | Unique: 4 | Missing: 0
+default: object | Unique: 2 | Missing: 0
+balance: int64 | Unique: 7168 | Missing: 0
+housing: object | Unique: 2 | Missing: 0
+loan: object | Unique: 2 | Missing: 0
+contact: object | Unique: 3 | Missing: 0
+day: int64 | Unique: 31 | Missing: 0
+month: object | Unique: 12 | Missing: 0
+duration: int64 | Unique: 1573 | Missing: 0
+campaign: int64 | Unique: 48 | Missing: 0
+pdays: int64 | Unique: 559 | Missing: 0
+previous: int64 | Unique: 41 | Missing: 0
+poutcome: object | Unique: 4 | Missing: 0
+y: object | Unique: 2 | Missing: 0
+
+WARNINGS:
+----------------------------------------
+• Column 'campaign': 4 values outside expected range (0-50)
+• Column 'previous': 1 values outside expected range (0-100)
+
+PROCESSING COMPLETED: SUCCESS
+============================================================

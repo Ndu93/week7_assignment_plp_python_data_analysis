@@ -1,0 +1,24 @@
+2025-09-21 22:47:52,924 - INFO - Starting data processing pipeline...
+2025-09-21 22:47:52,928 - INFO - Reading file: bank-full.csv (Size: 4.40 MB)
+2025-09-21 22:47:53,153 - INFO - Successfully loaded data. Shape: (45211, 17)
+2025-09-21 22:47:53,164 - INFO - Data type validation completed
+2025-09-21 22:47:53,235 - INFO - No missing values found in the dataset
+2025-09-21 22:47:53,252 - WARNING - Column 'campaign': 4 outliers detected
+2025-09-21 22:47:53,261 - WARNING - Column 'previous': 1 outliers detected
+2025-09-21 22:47:53,382 - INFO - No duplicate rows found
+2025-09-21 22:47:53,493 - INFO - Data processing completed. Report saved to 'data_processing_report.txt'
+2025-09-21 22:47:53,496 - INFO - Starting data processing pipeline...
+2025-09-21 22:47:53,498 - ERROR - File error: File not found: nonexistent-file.csv
+2025-09-21 22:47:53,502 - ERROR - Failed to read CSV file. Processing stopped.
+2025-09-21 22:47:53,504 - INFO - Starting data processing pipeline...
+2025-09-21 22:47:53,506 - ERROR - Value error: File is empty
+2025-09-21 22:47:53,509 - ERROR - Failed to read CSV file. Processing stopped.
+2025-09-21 22:47:53,511 - INFO - Starting data processing pipeline...
+2025-09-21 22:47:53,514 - INFO - Reading file: bank-full.csv (Size: 4.40 MB)
+2025-09-21 22:47:53,714 - INFO - Successfully loaded data. Shape: (45211, 17)
+2025-09-21 22:47:53,717 - INFO - Data type validation completed
+2025-09-21 22:47:53,857 - INFO - No missing values found in the dataset
+2025-09-21 22:47:53,865 - WARNING - Column 'campaign': 4 outliers detected
+2025-09-21 22:47:53,871 - WARNING - Column 'previous': 1 outliers detected
+2025-09-21 22:47:54,216 - INFO - No duplicate rows found
+2025-09-21 22:47:54,395 - INFO - Data processing completed. Report saved to 'data_processing_report.txt'
